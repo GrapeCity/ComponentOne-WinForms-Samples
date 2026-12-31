@@ -11,7 +11,7 @@ This repository contains practical samples showing how to use ComponentOne contr
 
 The samples demonstrate:
 
-* High-performance data grids with editing, sorting, filtering, grouping, and hierarchical data
+* High-performance datagrids with editing, sorting, filtering, grouping, and hierarchical data
 * Flexible charts, gauges, diagrams and maps for business data visualization
 * Reporting, document viewing, and Excel export capabilities
 * Input, navigation, ribbon, docking, and dashboard layout controls
@@ -22,7 +22,7 @@ ComponentOne WinForms UI controls are designed for .NET desktop developers build
 
 ### **Repository Organization**
 
-Sample projects are organized into subfolders for `.NET Framework` or `Core` for .NET 6+. All samples are provided in C# and some samples are provided for VB.NET under a `VB` folder. Each sample folder contains its own readme file with information about the demonstrated control and relevant implementation details.
+Sample projects are organized into subfolders for `.NET Framework` or `Core` for .NET 10+. All samples are provided in C# and some samples are provided for VB.NET under a `VB` subfolder. Each sample folder contains its own readme file with information about the demonstrated control and relevant implementation details.
 
 The samples reference ComponentOne control packages but do not include the packages themselves. Packages can be obtained from NuGet.org or the local package source installed by the [ComponentOne Control Panel](https://developer.mescius.com/componentone/download?utm_source=GitHub&utm_medium=C1&utm_campaign=C1-Listing-WinForms).
 
